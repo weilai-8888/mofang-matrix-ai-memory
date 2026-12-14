@@ -1,0 +1,32 @@
+# Local user data and handoff exports
+.mofang/
+my-ai-memory/
+private/
+memory/
+conversations/
+backups/
+exports/
+HANDOFF.md
+MEMORY.md
+USER.md
+*.jsonl
+conversations*.json
+*.zip
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+
+# Build and editor files
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
